@@ -1,0 +1,13 @@
+body { font-family: Inter, system-ui, Arial; margin: 0; padding: 0; background: #f7f7fb; color:#222; }
+.container { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+.app-header { background:#0f172a; color:white; padding:12px 16px; }
+.app-header a { color:white; text-decoration:none; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-top: 12px; }
+.card { background:white; padding:12px; border-radius:10px; box-shadow: 0 4px 10px rgba(20,20,40,0.06); }
+.form, .task-form { display:flex; gap:8px; margin:12px 0; }
+.form input, .task-form input, textarea { padding:8px; border-radius:6px; border:1px solid #ddd; }
+.kanban { display:flex; gap:12px; margin-top: 16px; }
+.column { background: #fff; padding:8px; border-radius:8px; flex:1; min-width:200px; }
+.task-card { background:#f9fafb; padding:8px; border-radius:6px; margin-bottom:8px; }
+.muted { color:#6b7280; font-size: 0.9rem; }
+.error { color: #b00020; }
